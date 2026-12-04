@@ -644,7 +644,7 @@ export const AlphabetteHeader: React.FC<AlphabetteHeaderProps> = ({
               </div>
             )}
 
-            {/* Modale : Abonnement (7 mai — 15 € / an ou 40 € / an) */}
+            {/* Modale : Abonnement (7 mai — 15 € / an par application) */}
             {activeModal === 'subscription' && (
               <div className="p-5 space-y-4">
                 <div className="flex items-center justify-between">
@@ -672,13 +672,6 @@ export const AlphabetteHeader: React.FC<AlphabetteHeaderProps> = ({
                       15 € <span className="text-sm font-normal text-slate-600 dark:text-slate-400">/ an</span>
                     </div>
                     <p className="text-xs text-slate-600 dark:text-slate-400 mt-1">Accès complet à l’appli de votre choix.</p>
-                  </div>
-                  <div className="rounded-xl border-2 border-amber-500 p-4 bg-amber-50/60 dark:bg-amber-950/30">
-                    <div className="text-xs font-semibold text-amber-800 dark:text-amber-300">Toute la suite</div>
-                    <div className="font-mono-num text-2xl font-extrabold text-slate-950 dark:text-white mt-1">
-                      40 € <span className="text-sm font-normal text-slate-600 dark:text-slate-400">/ an</span>
-                    </div>
-                    <p className="text-xs text-slate-700 dark:text-slate-300 mt-1">Toutes les applis Alphabette en un compte.</p>
                   </div>
                 </div>
                 <div className="flex justify-end pt-1">
