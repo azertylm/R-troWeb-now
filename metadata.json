@@ -1,0 +1,6 @@
+{
+  "name": "RétroWeb+",
+  "description": "Les 24 sites et services cultes des années 90-2000 dans ce qu'ils sont réellement devenus aujourd'hui — Écosystème Alphabette.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

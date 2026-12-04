@@ -1,0 +1,81 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  html {
+    font-size: 16px;
+    font-family: 'DM Sans', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
+    min-height: 100dvh;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  code, pre, .font-mono-num {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* BIG accessibility mode isolated strictly to the main content wrapper */
+.retroweb-big-mode {
+  font-size: 1.1875rem;
+  line-height: 1.65;
+}
+
+.retroweb-big-mode h1 {
+  font-size: 1.85rem;
+}
+
+.retroweb-big-mode h2 {
+  font-size: 1.5rem;
+}
+
+.retroweb-big-mode h3 {
+  font-size: 1.25rem;
+}
+
+.retroweb-big-mode p,
+.retroweb-big-mode li,
+.retroweb-big-mode input,
+.retroweb-big-mode textarea,
+.retroweb-big-mode select {
+  font-size: 1.125rem;
+}
+
+/* Simple mode hides secondary badges and increases spacing */
+.retroweb-simple-mode .simple-hide {
+  display: none !important;
+}
+
+/* Print handling */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}
+
+/* Focus ring accessibility */
+:focus-visible {
+  outline: 2.5px solid #4f46e5;
+  outline-offset: 2px;
+}
+
+.dark :focus-visible {
+  outline-color: #818cf8;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
