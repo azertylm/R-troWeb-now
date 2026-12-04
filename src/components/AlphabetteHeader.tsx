@@ -662,7 +662,7 @@ export const AlphabetteHeader: React.FC<AlphabetteHeaderProps> = ({
                   </button>
                 </div>
                 <p className="text-sm leading-relaxed text-slate-700 dark:text-slate-300">
-                  Lancement de l’abonnement payant prévu le <strong>7 mai</strong> pour soutenir des applications
+                  Début de l’abonnement payant prévu le <strong> 7 mai 2027</strong> pour soutenir des applications
                   européennes sans publicité ni pistage :
                 </p>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
