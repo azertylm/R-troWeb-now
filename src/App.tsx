@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { AlphabetteHeader } from './components/AlphabetteHeader';
+
 import { SiteNavBar } from './components/HistoryDrawer';
 import { LauncherGrid, PhaseTwoStubCard } from './components/LauncherGrid';
 import { SITES_CATALOG } from './data/sites';
@@ -185,17 +185,7 @@ export default function App() {
 
   return (
     <div className="min-h-dvh flex flex-col bg-slate-50 dark:bg-slate-950 text-slate-950 dark:text-slate-50 transition-colors">
-      {/* Double barre fixe Alphabette (toujours intacte et isolée du mode BIG) */}
-      <AlphabetteHeader
-        theme={theme}
-        onToggleTheme={() => setTheme((t) => (t === 'dark' ? 'light' : 'dark'))}
-        bigMode={bigMode}
-        onToggleBigMode={() => setBigMode((b) => !b)}
-        simpleMode={simpleMode}
-        onToggleSimpleMode={handleToggleSimpleMode}
-        onGoHome={goHome}
-        getSpeechText={getSpeechText}
-      />
+
 
       {/* Barre interne sticky + Tiroir Histoire quand un site est ouvert */}
       {activeSite && (
